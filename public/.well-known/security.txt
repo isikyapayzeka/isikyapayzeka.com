@@ -1,0 +1,6 @@
+# Bu sitede bir güvenlik açığı bulduysanız lütfen aşağıdaki adrese yazın.
+# If you find a security issue on this site, please report it to the address below.
+Contact: mailto:veribilimi@isik.edu.tr
+Expires: 2027-11-30T00:00:00.000Z
+Preferred-Languages: tr, en
+Canonical: https://isikyapayzeka.com/.well-known/security.txt
