@@ -8,10 +8,12 @@ http://isikyapayzeka.xyz/*              https://isikyapayzeka.com/:splat  301!
 https://www.isikyapayzeka.xyz/*         https://isikyapayzeka.com/:splat  301!
 http://www.isikyapayzeka.xyz/*          https://isikyapayzeka.com/:splat  301!
 
-# Netlify'ın verdiği adres de siteyi sunar; tek adres kalsın diye o da yönlendirilir.
+# Netlify'ın verdiği adres ve main dalının adresi de siteyi sunar; tek adres kalsın diye onlar da yönlendirilir.
 # Önizleme adresleri (deploy-preview-N--isikyapayzeka.netlify.app) bundan etkilenmez.
 https://isikyapayzeka.netlify.app/*     https://isikyapayzeka.com/:splat  301!
 http://isikyapayzeka.netlify.app/*      https://isikyapayzeka.com/:splat  301!
+https://main--isikyapayzeka.netlify.app/*  https://isikyapayzeka.com/:splat  301!
+http://main--isikyapayzeka.netlify.app/*   https://isikyapayzeka.com/:splat  301!
 
 # Yaka kartı QR'ı bu adrese gider. Hedefi değiştirmek için sadece sağdaki yolu değiştirin.
 # 302 (geçici) kullanılıyor: tarayıcılar ezberlemez, hedef sonradan değiştirilebilir.
