@@ -1,3 +1,16 @@
+# Güvenlik başlıkları, tüm adreslerde geçerlidir.
+# - Site başka bir sayfanın içine gömülemez (X-Frame-Options, frame-ancestors).
+# - Yalnızca sitenin kendi script'leri çalışır. script-src içindeki yer tutucuyu derleme sonunda
+#   scripts/csp-ozetleri.mjs doldurur, elle değiştirmeyin.
+# - Dışarıdan yalnızca Google Fonts yüklenir (link sayfası). Yeni bir dış kaynak eklenirse
+#   Content-Security-Policy satırına da eklenmelidir, yoksa tarayıcı onu engeller.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' __CSP_SCRIPT_OZETLERI__; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+
 # Derlenen CSS/JS dosyalarının adı içeriğe göre değişir; tarayıcı bir yıl saklayabilir.
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
