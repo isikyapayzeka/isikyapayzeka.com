@@ -10,9 +10,8 @@ tur: atolye
 konuklar:
   - "Hüseyin Gürhan Temiz · Europe Coding School"
 ortaklar: ["europe-coding-school"]
-ozet: "Bir fikri yapay zekâ araçlarıyla çalışan bir web uygulamasına adım adım dönüştürüyoruz: proje planı, kullanıcı girişi ve veritabanı, yapay zekâ özelliği ve yayın. Kod bilgisi gerekmez, katılım ücretsiz."
-ozetEn: "Step by step from an idea to a working AI-powered web app: project plan, sign-in and database, an AI feature and launch. No coding experience needed, free to join."
-kayitLinki: "https://luma.com/r8oxxsdj"
+ozet: "Bir fikri yapay zekâ araçlarıyla çalışan bir web uygulamasına adım adım dönüştürdük: proje planı, kullanıcı girişi ve veritabanı, yapay zekâ özelliği ve yayın."
+ozetEn: "We turned an idea into a working AI-powered web app step by step: project plan, sign-in and database, an AI feature and launch."
 link: "https://www.instagram.com/p/Df6wi9rt1D0/"
 gorsel: "web-uygulamasi-afis"
 gorselAlt: "Yapay Zekâ ile Web Uygulaması atölyesinin afişi"
